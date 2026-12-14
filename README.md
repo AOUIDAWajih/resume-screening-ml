@@ -164,7 +164,7 @@ resume-screening-ml/
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/Gugilla-Aakash/resume-screening-ml.git
+https://github.com/AOUIDAWajih/resume-screening-ml.git
 cd resume-screening-ml
 ```
 
