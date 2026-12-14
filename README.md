@@ -1,4 +1,3 @@
-> Copie du projet [Gugilla-Aakash/resume-screening-ml](https://github.com/Gugilla-Aakash/resume-screening-ml) (licence MIT, voir LICENSE). Auteur d'origine : Gugilla-Aakash.
 
 # 🧠 Resume Matcher  
 ### Intelligent Resume ↔ Job Description Matching System
@@ -211,15 +210,6 @@ streamlit run resume_matcher/app.py
 - Resume improvement suggestions
 - Cloud scaling and performance optimization
 - Multi-language resume support
-
----
-
-## 👨‍💻 Author
-
-**Gugilla Aakash**  
-Aspiring Machine Learning Engineer  
-
-GitHub: https://github.com/Gugilla-Aakash
 
 ---
 
